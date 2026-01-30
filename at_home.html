@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>At Home with Ira</title>
+ <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #faf9f6;
+  color: #333;
+}
+
+/* HERO */
+.hero {
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-content img {
+  width: 250px;
+  border-radius: 6px;
+}
+
+.hero-text h2 {
+  color: #0c4a4a;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: bold;
+}
+
+button {
+  background: #d86a5c;
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* STRIP */
+.strip {
+  background: #0c4a4a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* INCLUDED */
+.included {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.included h2 {
+  margin-bottom: 30px;
+  color: #0c4a4a;
+}
+
+.included-grid {
+  max-width: 800px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card p {
+  margin-top: 10px;
+}
+
+/* LEARN */
+.learn {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start; 
+  align-items: center;
+ gap: 10px;
+  padding: 40px 20px;
+}
+
+.learn-text {
+  flex: 1;
+  margin: 0px;
+}
+
+.learn-text h2 {
+  color: #0c4a4a;
+  margin-bottom: 15px;
+}
+
+.learn-text ul {
+  margin-bottom: 20px;
+}
+
+.learn-text li {
+  margin-bottom: 8px;
+}
+
+.learn-img {
+  flex: 1;
+}
+
+.learn-img img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  margin: 0px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-content,
+  .learn {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .included-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+ </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <img src="atimg1.avif" alt="Ira Yoga">
+    <div class="hero-text">
+      <h2>At Home with Ira</h2>
+      <p>
+        An ever-growing collection of yoga classes to support your well-being
+        and spiritual growth.
+      </p>
+      <p class="price">₹ 999 for 1 month</p>
+      <button>Enroll Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- INFO STRIP -->
+<section class="strip">
+ <p>
+These are a collection of pre-recorded videos of Ira's classes that were taught live on Zoom.<br>
+ These include Hatha Yoga classes, pranayama mediation and Yin Yoga.They also include 21 day pranayama  <br>
+ and meditation programs. </p>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section class="included">
+  <h2>What’s Included</h2>
+
+  <div class="included-grid">
+    <div class="card">
+      <img src="ath2.avif">
+      <p>Pre-recorded yoga classes by Ira Trivedi<br>
+         ( Zoom recordings)</p>
+    </div>
+
+    <div class="card">
+      <img src="ath3.avif">
+      <p>Access to 21-day pranayama and meditation programs</p>
+    </div>
+
+    <div class="card">
+      <img src="ath4.avif">
+      <p>Access to all yoga recordings for <br>
+        1 month</p>
+    </div>
+
+    <div class="card">
+      <img src="ath5.avif">
+      <p>Ira's humorous tales offer life's lessons, <br>
+        guiding us with wisdom.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHO IS THIS FOR -->
+<section class="strip">
+  <h1>Who is this Course for?</h1><br>
+  <p>Suitable for Beginner-Intermediate yog is seeking<br>
+     various yoga courses to take in the comfort of<br>
+      one's own home.</p>
+</section>
+
+<!-- LEARNING SECTION -->
+<section class="learn">
+  <div class="learn-text">
+    <h2>What you’ll learn!</h2><br>
+    <h3>​Just @ ₹999 for 1 month</h3><br>
+    <ul>
+      <li>Improve strength, flexibility, and stability <br>
+        through Hatha Yoga</li>
+      <li>Destress and go inwards through Ira's <br>
+        Yin Yoga classes</li>
+      <li>Learn simple and effective pranayama <br>
+        practices</li>
+    </ul>
+    <button>Enroll Now</button>
+  </div>
+
+  <div class="learn-img">
+    <img src="ath6.avif">
+  </div>
+</section>
+
+</body>
+</html>
